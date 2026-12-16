@@ -1,51 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simba Volt | Power & Precision</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simbaoni Family | Events, Activities &amp; Projects</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">SIMBA <span>VOLT</span></div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">SIMBAONI <span>FAMILY</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#events">Events</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#add-record" class="btn-nav">+ Log Record</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <section id="hero">
-        <div class="hero-content">
-            <h1>Energizing the Future</h1>
-            <p>Reliable electrical solutions and high-power engineering.</p>
-            <a href="#services" class="btn">Explore Our Projects</a>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="tagline">EVENTS • ACTIVITIES • FAMILY PROJECTS</p>
+        <h1>The Simbaoni Family Record &amp; Hub</h1>
+        <p class="subtitle">
+          A central home for documenting our family milestones, gatherings, shared activities, and ongoing development projects across every generation.
+        </p>
+        <div class="hero-actions">
+          <a href="#add-record" class="btn-primary">+ Add New Record</a>
+          <a href="#events" class="btn-secondary">Browse Archive</a>
+          <button type="button" id="export-btn" class="btn-secondary">Export Backup (.JSON)</button>
         </div>
+      </div>
     </section>
 
-    <section id="services">
-        <h2>Our Core Expertise</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Circuit Design</h3>
-                <p>Advanced PCB layouts and high-power amplifier prototyping.</p>
-            </div>
-            <div class="card">
-                <h3>Technical Repair</h3>
-                <p>Precision troubleshooting for hardware and power systems.</p>
-            </div>
-            <div class="card">
-                <h3>Consultancy</h3>
-                <p>Engineering methodology and project planning for modern infrastructure.</p>
-            </div>
+    <!-- Quick Filter Bar -->
+    <section class="filter-bar">
+      <div class="container filter-inner">
+        <span class="filter-label">Filter Records:</span>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+          <button class="filter-btn" data-filter="in progress">In Progress</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+          <button class="filter-btn" data-filter="planned">Planned</button>
         </div>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Simba Volt. All rights reserved.</p>
-    </footer>
+    <!-- Family Events Section -->
+    <section id="events" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">MILESTONES &amp; GATHERINGS</p>
+          <h2>Family Events</h2>
+        </div>
+
+        <div id="events-grid" class="card-grid">
+          <article class="card record-card" data-status="upcoming">
+            <div class="card-top">
+              <span class="badge badge-upcoming">Upcoming</span>
+              <span class="date">December 2026</span>
+            </div>
+            <h3>End-of-Year Family Reunion</h3>
+            <p>Annual gathering to celebrate the year's achievements, share meals, and plan goals for the new year.</p>
+          </article>
+
+          <article class="card record-card" data-status="completed">
+            <div class="card-top">
+              <span class="badge badge-completed">Completed</span>
+              <span class="date">September 2026</span>
+            </div>
+            <h3>Industrial Attachment &amp; Academic Milestone</h3>
+            <p>Celebrating completion of engineering attachment training in Mombasa and return to campus.</p>
+          </article>
+
+          <article class="card record-card" data-status="completed">
+            <div class="card-top">
+              <span class="badge badge-completed">Completed</span>
+              <span class="date">2026</span>
+            </div>
+            <h3>Family Thanksgiving &amp; Blessing</h3>
+            <p>Family prayer, gratitude, and fellowship bringing together elders, parents, and siblings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Activities Section -->
+    <section id="activities" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">SHARED MOMENTS</p>
+          <h2>Family Activities</h2>
+        </div>
+
+        <div id="activities-list" class="activity-list">
+          <div class="activity-item record-card" data-status="in progress">
+            <div class="activity-date">Monthly</div>
+            <div class="activity-details">
+              <h3>Family Check-In &amp; Updates</h3>
+              <p>Coordinating family news, school progress, travel updates, and mutual support across households.</p>
+            </div>
+          </div>
+
+          <div class="activity-item record-card" data-status="in progress">
+            <div class="activity-date">Seasonal</div>
+            <div class="activity-details">
+              <h3>Homestead &amp; Farm Visits</h3>
+              <p>Weekend visits to check on crops, livestock, maintenance, and spend quality time together outdoors.</p>
+            </div>
+          </div>
+
+          <div class="activity-item record-card" data-status="in progress">
+            <div class="activity-date">Ongoing</div>
+            <div class="activity-details">
+              <h3>Photo &amp; Story Archive</h3>
+              <p>Collecting family photos, historical stories, and memorable moments so nothing gets lost over time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">BUILDING TOGETHER</p>
+          <h2>Family Projects</h2>
+        </div>
+
+        <div id="projects-grid" class="card-grid">
+          <article class="card record-card" data-status="in progress">
+            <div class="card-top">
+              <span class="badge badge-active">In Progress</span>
+              <span class="date">2026</span>
+            </div>
+            <h3>Homestead Water &amp; Pump Setup</h3>
+            <p>Installing and upgrading reliable water pumping and storage infrastructure for household and farm use.</p>
+          </article>
+
+          <article class="card record-card" data-status="in progress">
+            <div class="card-top">
+              <span class="badge badge-active">In Progress</span>
+              <span class="date">2026</span>
+            </div>
+            <h3>Solar &amp; Backup Power Planning</h3>
+            <p>Evaluating direct solar and backup power solutions to ensure steady electricity at home.</p>
+          </article>
+
+          <article class="card record-card" data-status="planned">
+            <div class="card-top">
+              <span class="badge badge-planned">Planned</span>
+              <span class="date">2027</span>
+            </div>
+            <h3>Simbaoni Digital Archive</h3>
+            <p>Expanding this website with photo albums, family tree records, and downloadable event memories.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Gallery Section -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">MEMORIES</p>
+          <h2>Family Photo Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img
+              src="asset/reunion.jpg"
+              alt="Reunion and family gatherings"
+              onload="this.nextElementSibling.style.display='none'"
+              onerror="this.style.display='none'"
+            />
+            <div class="gallery-fallback">
+              <span>Reunion &amp; Gatherings</span>
+              <small>Place photo at asset/reunion.jpg</small>
+            </div>
+            <figcaption>Reunion &amp; Gatherings</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="asset/homestead.jpg"
+              alt="Homestead and farm moments"
+              onload="this.nextElementSibling.style.display='none'"
+              onerror="this.style.display='none'"
+            />
+            <div class="gallery-fallback">
+              <span>Homestead &amp; Farm</span>
+              <small>Place photo at asset/homestead.jpg</small>
+            </div>
+            <figcaption>Homestead &amp; Farm</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="asset/milestone.jpg"
+              alt="Milestones and celebrations"
+              onload="this.nextElementSibling.style.display='none'"
+              onerror="this.style.display='none'"
+            />
+            <div class="gallery-fallback">
+              <span>Milestones &amp; Celebrations</span>
+              <small>Place photo at asset/milestone.jpg</small>
+            </div>
+            <figcaption>Milestones &amp; Celebrations</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Log a New Record Section -->
+    <section id="add-record" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">UPDATE THE ARCHIVE</p>
+          <h2>Log a Family Event, Activity, or Project</h2>
+        </div>
+
+        <form id="record-form" class="record-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="record-category">Category</label>
+              <select id="record-category" required>
+                <option value="event">Family Event</option>
+                <option value="activity">Family Activity</option>
+                <option value="project">Family Project</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="record-status">Status</label>
+              <select id="record-status" required>
+                <option value="Upcoming">Upcoming</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+                <option value="Planned">Planned</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="record-date">Date / Timeline</label>
+              <input type="text" id="record-date" placeholder="e.g., Jan 2027" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="record-title">Title</label>
+            <input type="text" id="record-title" placeholder="e.g., Easter Family Gathering" required />
+          </div>
+
+          <div class="form-group">
+            <label for="record-desc">Details</label>
+            <textarea id="record-desc" rows="3" placeholder="Write a short note about what happened or what is planned..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Save to Family Archive</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container footer-content">
+      <p><strong>SIMBAONI FAMILY</strong> — Preserving our events, activities, and projects.</p>
+      <p class="footer-note">Updated December 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
