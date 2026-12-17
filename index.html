@@ -277,7 +277,12 @@
       <p class="footer-note">Updated December 2026</p>
     </div>
   </footer>
-
+<!-- Photo Lightbox Modal -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
+  <img id="lightbox-img" src="" alt="Full size family photo" />
+  <p id="lightbox-caption"></p>
+</div>
   <script src="script.js"></script>
 </body>
 </html>
